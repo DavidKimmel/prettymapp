@@ -135,3 +135,16 @@ cache/
 prettybasicmaps/cache
 prettybasicmaps/tests/cache
 streamlit-prettybasicmaps/prints
+
+# GLcollective render outputs (keep TestBatch for production samples)
+glcollective/output/dc_*
+glcollective/output/amsterdam_*
+glcollective/output/baltimore_*
+glcollective/output/new_*
+glcollective/output/paris_*
+glcollective/output/pittsburgh_*
+glcollective/output/richmond_*
+glcollective/output/ny_*
+glcollective/output/themes/
+glcollective/output/city_posters/
+glcollective/output/florence/

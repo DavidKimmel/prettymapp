@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(pip show:*)",
+      "Bash(head:*)",
+      "Bash(uv run:*)",
+      "Bash(file:*)",
+      "Bash(tasklist:*)",
+      "Bash(obsidian create:*)",
+      "Read(//c/Users/kimme//**)",
+      "Read(//d//**)",
+      "Read(//e//**)",
+      "Bash(obsidian help:*)",
+      "Bash(taskkill //PID 51156 //F)"
+    ]
+  }
+}
